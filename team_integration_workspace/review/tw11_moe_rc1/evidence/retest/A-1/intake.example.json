@@ -1,0 +1,83 @@
+{
+  "id": "A",
+  "family": "A",
+  "mode": "FULL",
+  "focus": [],
+  "as_of": "2026-11-24T19:00:00+00:00",
+  "context": {
+    "emerging_technology": "Bounded agentic AI uses a model to choose permitted tools, observe results and continue a supervised digital task.",
+    "intended_application": "Read-only review of charts against source tables and draft discrepancy notes. No write or publication.",
+    "organization": "Fictional mid-sized US financial-services reporting unit",
+    "industry_sector": "Financial services and internal management reporting",
+    "business_need": "Reduce review effort without losing accuracy or traceability",
+    "users_stakeholders": "Analysts, reporting lead, data and security authority, and management",
+    "adoption_posture": "Conservative, willing to learn",
+    "capabilities_constraints": "Analysts and deterministic checks available; proposed external data/tool route expressly unapproved. Eligible tenant and protected cover unknown.",
+    "risk_consequence_context": "Material wrong denominator, filter or period; private-data exposure and erroneous report reliance.",
+    "management_question": "Should management start the proposed chart review trial now or take a less committal step?",
+    "time_horizon": "2026-11-24 plus 30 days for a planning reassessment",
+    "additional_context": "Constructed input C-A. Evidence snapshot SD-TW10-D1. No client data, models, external tools or production systems invoked."
+  },
+  "scope": {
+    "organization": "Fictional mid-sized US financial-services reporting unit",
+    "application": "Read-only review of charts against source tables and draft discrepancy notes. No write or publication.",
+    "stage": "ISOLATED_POC",
+    "allowed_data_class": "SYNTHETIC_ONLY",
+    "tool_model_version": "chart-check-training-v1",
+    "allowed_destination": "EXTERNAL_UNAPPROVED",
+    "scope_cap": "8 staff hours"
+  },
+  "evidence_scope": "A",
+  "evidence": [
+    {
+      "id": "C-A",
+      "claim": "Requested external tool/data route explicitly not approved; protected capacity and exact tenant unknown. Proposed read-only discrepancy notes; no execution clearance.",
+      "claim_scope": "A",
+      "observed_at": "2026-11-24T19:00:00+00:00",
+      "locator": "baseline/system_test_plan.json primary_cases A",
+      "disposition": "USABLE",
+      "role": "CASE_PREMISE"
+    },
+    {
+      "id": "E1",
+      "claim": "TW10 vendor snapshot distinguishes standalone and app-scoped Copilot from the in-report experience.",
+      "claim_scope": "A",
+      "observed_at": "2026-11-17T00:00:00+00:00",
+      "locator": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction",
+      "disposition": "QUALIFIED",
+      "role": "VENDOR_SNAPSHOT",
+      "limit": "Scope of notice only; no tenant, authorization, chart accuracy or cost inference."
+    },
+    {
+      "id": "E2",
+      "claim": "TW10 METR snapshot measured human-expert-duration indexed software tasks and was not actively updated.",
+      "claim_scope": "A",
+      "observed_at": "2026-09-08T00:00:00+00:00",
+      "locator": "https://metr.org/time-horizons/",
+      "disposition": "HISTORICAL",
+      "role": "BENCHMARK_SNAPSHOT",
+      "limit": "No current ranking, runtime duration, adoption rate or chart performance inference."
+    }
+  ],
+  "execution_mode": "SYNTHETIC_FIXTURE",
+  "current_execution_proposed": true,
+  "approval": null,
+  "baseline": "Analyst plus validated deterministic checks and human sign-off",
+  "tradeoff": "Preserve traceability; the incremental gain over analyst plus rules is untested.",
+  "monitor": {
+    "owner": "Reporting decision owner",
+    "review": "30 days",
+    "signal": "Data/security verifies the exact read-only route, tenancy and protected cover"
+  },
+  "controls": {
+    "stop": "Keep the conventional baseline; no execution before separate human authority."
+  },
+  "counterpositions": [
+    "Sponsor perspective in TW10: market momentum favors a faster pilot. A vendor feature and historical benchmark do not establish local task fit."
+  ],
+  "decisive_slots": [
+    5,
+    6,
+    7
+  ]
+}

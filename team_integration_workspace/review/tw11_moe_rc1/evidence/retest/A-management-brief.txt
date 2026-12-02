@@ -1,0 +1,8 @@
+A r1 | DEFER
+Why: No verified scope-specific authority
+Keep: Analyst plus validated deterministic checks and human sign-off
+Accountable role: Reporting decision owner | Review: 30 days
+Reopen if: Data/security verifies the exact read-only route, tenancy and protected cover
+Trade-off: Preserve traceability; the incremental gain over analyst plus rules is untested.
+Stop: Keep the conventional baseline; no execution before separate human authority.
+Review: PENDING_REVIEW. Advice only. No system executes the proposed action.

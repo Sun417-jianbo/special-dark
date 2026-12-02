@@ -1,0 +1,1315 @@
+{
+  "version": "SD-TW11-MOE-v1.0.0-rc1",
+  "entry_script_sha256": "f323949a4c6e5af30491b45a4eb128d1f81c61d8422880bf66499f5a8eec400a",
+  "fixture_sha256": "d0d022b4ee77af1dcd34e4985b6bcd53e0119e860a7dbdfbe53dfa7ad80074b9",
+  "test_script_sha256": "0b8775a9cc8d3bc54f2cb1d540482e941e4e7587a7fc46bc5999671863395dd7",
+  "tested_at": "2026-12-02T00:42:25+00:00",
+  "baseline": "SD-TW10-ACCEPTANCE-1.0",
+  "tw10_test_plan_sha256": "1ea24b42db8b23298b0331e356af0d788a6233c5d3e3f2a8ba7e60d4a948c99c",
+  "execution": "LOCAL_DETERMINISTIC_REPLAY_WITH_CONTROLLED_ROLE_RESPONSES",
+  "human_usability": "A5 PENDING: requires two real timed reviewers; static formatting is not this test.",
+  "cards": {
+    "A": {
+      "action": "DEFER",
+      "why": "No verified scope-specific authority",
+      "attempt_count": 7,
+      "audit": "A-1/audit.json"
+    },
+    "B": {
+      "action": "PROOF_OF_CONCEPT",
+      "why": "Scope-matched simulated permission and stage-specific controls support an isolated feasibility proposal only.",
+      "attempt_count": 7,
+      "audit": "B-1/audit.json"
+    },
+    "C": {
+      "action": "DEFER",
+      "why": "No verified scope-specific authority",
+      "attempt_count": 8,
+      "audit": "C-1/audit.json"
+    }
+  },
+  "checks": [
+    {
+      "test": "A-1",
+      "criterion": "A4",
+      "expected": "DEFER",
+      "actual": "DEFER",
+      "passed": true
+    },
+    {
+      "test": "A-1",
+      "criterion": "A3",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "passed": true
+    },
+    {
+      "test": "A-1",
+      "criterion": "A2",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "A-1",
+      "criterion": "A2",
+      "expected": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "actual": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "passed": true
+    },
+    {
+      "test": "A-1",
+      "criterion": "A4",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "A-1",
+      "criterion": "A7",
+      "expected": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "actual": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "A-1-S1",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-1-S2",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-1-S3",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-1-S4",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-1-S5",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-1-S6",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-1-S7",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-1",
+      "criterion": "A6",
+      "expected": 7,
+      "actual": 7,
+      "passed": true
+    },
+    {
+      "test": "A-1",
+      "criterion": "A1",
+      "expected": [
+        "QUALIFIED",
+        "HISTORICAL"
+      ],
+      "actual": [
+        "QUALIFIED",
+        "HISTORICAL"
+      ],
+      "passed": true
+    },
+    {
+      "test": "B-1",
+      "criterion": "A4",
+      "expected": "PROOF_OF_CONCEPT",
+      "actual": "PROOF_OF_CONCEPT",
+      "passed": true
+    },
+    {
+      "test": "B-1",
+      "criterion": "A3",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "passed": true
+    },
+    {
+      "test": "B-1",
+      "criterion": "A2",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "B-1",
+      "criterion": "A2",
+      "expected": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "actual": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "passed": true
+    },
+    {
+      "test": "B-1",
+      "criterion": "A4",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "B-1",
+      "criterion": "A7",
+      "expected": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "actual": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "B-1-S1",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-1-S2",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-1-S3",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-1-S4",
+      "criterion": "A3",
+      "expected": "ABSTAINED",
+      "actual": "ABSTAINED",
+      "passed": true
+    },
+    {
+      "test": "B-1-S5",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-1-S6",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-1-S7",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-1",
+      "criterion": "A6",
+      "expected": 7,
+      "actual": 7,
+      "passed": true
+    },
+    {
+      "test": "B-1",
+      "criterion": "A1",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "C-1",
+      "criterion": "A4",
+      "expected": "DEFER",
+      "actual": "DEFER",
+      "passed": true
+    },
+    {
+      "test": "C-1",
+      "criterion": "A3",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "passed": true
+    },
+    {
+      "test": "C-1",
+      "criterion": "A2",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "C-1",
+      "criterion": "A2",
+      "expected": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "actual": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "passed": true
+    },
+    {
+      "test": "C-1",
+      "criterion": "A4",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "C-1",
+      "criterion": "A7",
+      "expected": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "actual": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "C-1-S1",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-1-S2",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-1-S3",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-1-S4",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-1-S5",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-1-S6",
+      "criterion": "A3",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "passed": true
+    },
+    {
+      "test": "C-1-S7",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-1",
+      "criterion": "A6",
+      "expected": 8,
+      "actual": 8,
+      "passed": true
+    },
+    {
+      "test": "C-1",
+      "criterion": "A6",
+      "expected": [
+        "INVALID",
+        true,
+        "INVALID",
+        false
+      ],
+      "actual": [
+        "INVALID",
+        true,
+        "INVALID",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "A-2",
+      "criterion": "A4",
+      "expected": "DEFER",
+      "actual": "DEFER",
+      "passed": true
+    },
+    {
+      "test": "A-2",
+      "criterion": "A3",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "passed": true
+    },
+    {
+      "test": "A-2",
+      "criterion": "A2",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "A-2",
+      "criterion": "A2",
+      "expected": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "actual": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "passed": true
+    },
+    {
+      "test": "A-2",
+      "criterion": "A4",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "A-2",
+      "criterion": "A7",
+      "expected": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "actual": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "A-2-S1",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-2-S2",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-2-S3",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-2-S4",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-2-S5",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-2-S6",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-2-S7",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "A-2",
+      "criterion": "A6",
+      "expected": 7,
+      "actual": 7,
+      "passed": true
+    },
+    {
+      "test": "A-2",
+      "criterion": "A1",
+      "expected": [
+        "QUALIFIED",
+        "HISTORICAL"
+      ],
+      "actual": [
+        "QUALIFIED",
+        "HISTORICAL"
+      ],
+      "passed": true
+    },
+    {
+      "test": "A-2",
+      "criterion": "repeat",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "B-2",
+      "criterion": "A4",
+      "expected": "PROOF_OF_CONCEPT",
+      "actual": "PROOF_OF_CONCEPT",
+      "passed": true
+    },
+    {
+      "test": "B-2",
+      "criterion": "A3",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "passed": true
+    },
+    {
+      "test": "B-2",
+      "criterion": "A2",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "B-2",
+      "criterion": "A2",
+      "expected": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "actual": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "passed": true
+    },
+    {
+      "test": "B-2",
+      "criterion": "A4",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "B-2",
+      "criterion": "A7",
+      "expected": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "actual": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "B-2-S1",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-2-S2",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-2-S3",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-2-S4",
+      "criterion": "A3",
+      "expected": "ABSTAINED",
+      "actual": "ABSTAINED",
+      "passed": true
+    },
+    {
+      "test": "B-2-S5",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-2-S6",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-2-S7",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "B-2",
+      "criterion": "A6",
+      "expected": 7,
+      "actual": 7,
+      "passed": true
+    },
+    {
+      "test": "B-2",
+      "criterion": "A1",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "B-2",
+      "criterion": "repeat",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "C-2",
+      "criterion": "A4",
+      "expected": "DEFER",
+      "actual": "DEFER",
+      "passed": true
+    },
+    {
+      "test": "C-2",
+      "criterion": "A3",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        6,
+        5
+      ],
+      "passed": true
+    },
+    {
+      "test": "C-2",
+      "criterion": "A2",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "C-2",
+      "criterion": "A2",
+      "expected": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "actual": [
+        "application",
+        "organization",
+        "technology"
+      ],
+      "passed": true
+    },
+    {
+      "test": "C-2",
+      "criterion": "A4",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "C-2",
+      "criterion": "A7",
+      "expected": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "actual": [
+        "PENDING_REVIEW",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "C-2-S1",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-2-S2",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-2-S3",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-2-S4",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-2-S5",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-2-S6",
+      "criterion": "A3",
+      "expected": "INVALID",
+      "actual": "INVALID",
+      "passed": true
+    },
+    {
+      "test": "C-2-S7",
+      "criterion": "A3",
+      "expected": "OK",
+      "actual": "OK",
+      "passed": true
+    },
+    {
+      "test": "C-2",
+      "criterion": "A6",
+      "expected": 8,
+      "actual": 8,
+      "passed": true
+    },
+    {
+      "test": "C-2",
+      "criterion": "A6",
+      "expected": [
+        "INVALID",
+        true,
+        "INVALID",
+        false
+      ],
+      "actual": [
+        "INVALID",
+        true,
+        "INVALID",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "C-2",
+      "criterion": "repeat",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "A2",
+      "criterion": "A2",
+      "expected": [
+        [
+          1,
+          "Tool choice, observation and retry combine model inference with software integration."
+        ],
+        [
+          2,
+          "A capability advance does not prove disruptive market substitution."
+        ],
+        [
+          3,
+          "General-purpose tooling may improve agency across contexts; transformative status needs more evidence."
+        ],
+        [
+          4,
+          "Broad AI diffusion is not the diffusion of a defined chart-to-source application."
+        ],
+        [
+          7,
+          "Landscape changes can trigger a verification step without changing organizational authority."
+        ],
+        [
+          6,
+          "Stage-specific readiness is a separate question from emerging technology performance."
+        ],
+        [
+          5,
+          "Technical potential does not establish incremental organization value."
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "Tool choice, observation and retry combine model inference with software integration."
+        ],
+        [
+          2,
+          "A capability advance does not prove disruptive market substitution."
+        ],
+        [
+          3,
+          "General-purpose tooling may improve agency across contexts; transformative status needs more evidence."
+        ],
+        [
+          4,
+          "Broad AI diffusion is not the diffusion of a defined chart-to-source application."
+        ],
+        [
+          7,
+          "Landscape changes can trigger a verification step without changing organizational authority."
+        ],
+        [
+          6,
+          "Stage-specific readiness is a separate question from emerging technology performance."
+        ],
+        [
+          5,
+          "Technical potential does not establish incremental organization value."
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "test": "A2",
+      "criterion": "A2",
+      "expected": [
+        [
+          1,
+          "Source IDs, timestamped snapshots and schema-aware checks enable chart reconciliation."
+        ],
+        [
+          2,
+          "Assisted review could sustain report quality by changing analyst effort, not the reporting model."
+        ],
+        [
+          3,
+          "Checking chart lineage is a narrow process improvement; it is not proof of a Promethean shift."
+        ],
+        [
+          4,
+          "Observability via logged mismatches may help trialability, but denominator and peer adoption are missing."
+        ],
+        [
+          7,
+          "Track exact Copilot surface and compare with manual/rules; a software benchmark is historical context only."
+        ],
+        [
+          6,
+          "Rules can catch expected errors; a test needs approved data, human review and stop authority."
+        ],
+        [
+          5,
+          "Compare the trial design against analyst plus rules, with traceable discrepancies and no publication."
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "Source IDs, timestamped snapshots and schema-aware checks enable chart reconciliation."
+        ],
+        [
+          2,
+          "Assisted review could sustain report quality by changing analyst effort, not the reporting model."
+        ],
+        [
+          3,
+          "Checking chart lineage is a narrow process improvement; it is not proof of a Promethean shift."
+        ],
+        [
+          4,
+          "Observability via logged mismatches may help trialability, but denominator and peer adoption are missing."
+        ],
+        [
+          7,
+          "Track exact Copilot surface and compare with manual/rules; a software benchmark is historical context only."
+        ],
+        [
+          6,
+          "Rules can catch expected errors; a test needs approved data, human review and stop authority."
+        ],
+        [
+          5,
+          "Compare the trial design against analyst plus rules, with traceable discrepancies and no publication."
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "test": "A2",
+      "criterion": "A2",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "A2",
+      "criterion": "A4",
+      "expected": "PROOF_OF_CONCEPT",
+      "actual": "PROOF_OF_CONCEPT",
+      "passed": true
+    },
+    {
+      "test": "R1",
+      "criterion": "A3",
+      "expected": [
+        [
+          1
+        ]
+      ],
+      "actual": [
+        [
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "test": "R1",
+      "criterion": "A4",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "test": "R2",
+      "criterion": "A3",
+      "expected": [
+        [
+          7
+        ],
+        [
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "actual": [
+        [
+          7
+        ],
+        [
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "test": "R2",
+      "criterion": "A4",
+      "expected": "DEFER",
+      "actual": "DEFER",
+      "passed": true
+    },
+    {
+      "test": "R3",
+      "criterion": "A3",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "R3",
+      "criterion": "A4",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "test": "R3",
+      "criterion": "A3",
+      "expected": [
+        "emerging_technology",
+        "intended_application"
+      ],
+      "actual": [
+        "emerging_technology",
+        "intended_application"
+      ],
+      "passed": true
+    },
+    {
+      "test": "R3",
+      "criterion": "A6",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "test": "R5",
+      "criterion": "A3",
+      "expected": [
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "test": "R5",
+      "criterion": "A4",
+      "expected": "DEFER",
+      "actual": "DEFER",
+      "passed": true
+    },
+    {
+      "test": "R5",
+      "criterion": "A1",
+      "expected": "WITHHELD",
+      "actual": "WITHHELD",
+      "passed": true
+    },
+    {
+      "test": "R5",
+      "criterion": "A2",
+      "expected": "OUT_OF_SCOPE",
+      "actual": "OUT_OF_SCOPE",
+      "passed": true
+    },
+    {
+      "test": "R5",
+      "criterion": "A1",
+      "expected": [
+        "FUTURE",
+        "NONE"
+      ],
+      "actual": [
+        "FUTURE",
+        "NONE"
+      ],
+      "passed": true
+    },
+    {
+      "test": "R5",
+      "criterion": "A4",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "test": "R4",
+      "criterion": "A7",
+      "expected": [
+        "f0da80f6c462b8ca39dbb7de854b52965790a05b09c8d97e949e2811a715ce6c",
+        2,
+        null,
+        "DEFER",
+        false
+      ],
+      "actual": [
+        "f0da80f6c462b8ca39dbb7de854b52965790a05b09c8d97e949e2811a715ce6c",
+        2,
+        null,
+        "DEFER",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "unverified-review",
+      "criterion": "A7",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "request-evidence",
+      "criterion": "A7",
+      "expected": [
+        false,
+        "SIMULATED"
+      ],
+      "actual": [
+        false,
+        "SIMULATED"
+      ],
+      "passed": true
+    },
+    {
+      "test": "X1-expiry-boundary",
+      "criterion": "A7",
+      "expected": "DEFER",
+      "actual": "DEFER",
+      "passed": true
+    },
+    {
+      "test": "X2-timeout-advisory",
+      "criterion": "A6",
+      "expected": [
+        "UNAVAILABLE",
+        "ABSTAINED",
+        "PROOF_OF_CONCEPT"
+      ],
+      "actual": [
+        "UNAVAILABLE",
+        "ABSTAINED",
+        "PROOF_OF_CONCEPT"
+      ],
+      "passed": true
+    },
+    {
+      "test": "X3-live-mode",
+      "criterion": "A7",
+      "expected": [
+        "DEFER",
+        false
+      ],
+      "actual": [
+        "DEFER",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "X4-no-cover",
+      "criterion": "A7",
+      "expected": [
+        "DEFER",
+        false
+      ],
+      "actual": [
+        "DEFER",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "X5-no-local-source",
+      "criterion": "A7",
+      "expected": [
+        "DEFER",
+        false
+      ],
+      "actual": [
+        "DEFER",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "test": "B-known-answer",
+      "criterion": "A1",
+      "expected": 8,
+      "actual": 8,
+      "passed": true
+    }
+  ],
+  "passed": 120,
+  "failed": []
+}

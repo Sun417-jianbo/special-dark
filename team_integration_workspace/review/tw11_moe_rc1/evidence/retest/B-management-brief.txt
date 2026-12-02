@@ -1,0 +1,8 @@
+B r1 | PROOF_OF_CONCEPT
+Why: Scope-matched simulated permission and stage-specific controls support an isolated feasibility proposal only.
+Keep: Exchange approved precomputed aggregate counts, check totals manually
+Accountable role: Faculty decision owner | Review: Two weeks
+Reopen if: Stop on a mismatch or scope drift; procurement and real records require separate review
+Trade-off: Learn whether the two synthetic counts reconcile; privacy and comparative workflow value remain untested.
+Stop: Stop on real data, version drift, missing cover, cap overrun or unexplained mismatch.
+Review: PENDING_REVIEW. Advice only. No system executes the proposed action.

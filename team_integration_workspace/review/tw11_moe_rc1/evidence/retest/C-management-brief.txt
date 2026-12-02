@@ -1,0 +1,8 @@
+C r1 | DEFER
+Why: No verified scope-specific authority
+Keep: Staff and cart; simpler handling aid if adequate
+Accountable role: Facilities decision owner | Review: 30 days
+Reopen if: Safety authority verifies equipment, trained cover and an approved site safety plan
+Trade-off: Hands-on learning may expose handling limits, but public demonstrations do not justify exposing staff or bystanders.
+Stop: Keep the conventional baseline; no execution before separate human authority.
+Review: PENDING_REVIEW. Advice only. No system executes the proposed action.
